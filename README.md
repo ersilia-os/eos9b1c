@@ -3,7 +3,7 @@
 Retrieves the 100 nearest neighbours of a query molecule in the Molport Screening Compound Database, a set of 5,313,502 purchasable compounds indexed by Ersilia. Three learned embeddings are searched independently, namely CLAMP for bioactivity, SAND for 3D shape and Mol-JEPA for predicted biological context, and their rankings are fused into one list. Ersilia built the search with LazySim, which indexes each embedding with turbovec 4-bit quantization.
 
 This model was incorporated on 2026-10-27.
-Last packaged on 2026-11-02.
+Last packaged on 2026-12-14.
 
 ## Information
 ### Identifiers
@@ -52,11 +52,11 @@ _10 of 100 columns are shown_
 ### Resource Consumption
 - **Model Size (Mb):** `5796`
 - **Environment Size (Mb):** `590`
-- **Image Size (Mb):** `5964.5`
+- **Image Size (Mb):** `5085.45`
 
 **Computational Performance (seconds):**
-- 10 inputs: `32.34`
-- 100 inputs: `54.91`
+- 10 inputs: `34.8`
+- 100 inputs: `58.05`
 - 10000 inputs: `-1`
 
 ### References
